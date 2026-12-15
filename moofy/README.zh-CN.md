@@ -13,7 +13,7 @@
 
 <p align="center">
   <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-supported-E95420?logo=ubuntu&logoColor=white">
-  <img alt="Windows" src="https://img.shields.io/badge/Windows-coming%20soon-0078D6?logo=windows&logoColor=white">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-supported-0078D6?logo=windows&logoColor=white">
   <img alt="license" src="https://img.shields.io/badge/license-freeware-green">
 </p>
 
@@ -27,7 +27,7 @@
 
 - 长长的奶油色顺毛、短短的布角、苏格兰格纹领结，会眨眼、眼睛跟着鼠标转。
 - 移动顺滑；可以拖到屏幕任意位置，松手就停在那里。
-- 点一下会开心冒爱心；右键菜单可以喂草、叫它回家睡觉、调自由活动、清空鱼池、切换中英文，或者关闭哞哞。
+- 点一下会开心冒爱心；右键菜单可以喂草、叫它回家睡觉、调自由活动、开关开机自动出现、清空鱼池、切换中英文，或者关闭哞哞。
 
 ### 🏡 牛棚和牧场
 - 左下角一座红色牛棚，进门、出门都有动画，睡觉时冒 Zzz。
@@ -41,6 +41,7 @@
 - 桌面出现新文件、新文件夹时，哞哞会从牧场出来，用角把图标一个个顶到屏幕顶部，排成整齐的一行行。
 - 多显示器切到单显示器时，掉进护栏、或者跑到不存在的屏幕上的文件，都会被挪到护栏外的空位。
 - **只挪位置，从不删除文件，也不会放进回收站。**
+- 图标掉进护栏或湖里，哞哞会马上去挪出来；图标太多、空地放不下时，剩下的先放在湖边和牧场里，并告诉你。
 
 ### 🎣 钓鱼和养鱼
 
@@ -52,6 +53,10 @@
 - 7 种鱼，大小、重量各不相同：鳑鲏、鲫鱼、金鱼、鲈鱼、草鱼、鲤鱼，还有稀有的锦鲤。哞哞用 **斤** 报重量。
 - 池塘最多养 16 条，满了会放生最轻的那条；鱼会一直保存，重启也不会丢。
 
+## 🖥️ 屏幕
+
+牛棚、牧场、池塘、湖会跟着主屏幕的大小整体缩放，在各种分辨率、缩放比例下样子都一样。
+
 ## 🌐 语言
 
 哞哞会跟着系统语言说话：系统是中文就说中文（重量用斤），其他语言一律说英文（重量用 kg）。
@@ -62,7 +67,7 @@
 | 系统 | 状态 |
 |---|---|
 | Ubuntu 22.04（GNOME 桌面，X11 会话） | ✅ 已支持 |
-| Windows 10 / 11 | 🚧 开发中 |
+| Windows 10 / 11（64 位） | ✅ 已支持 |
 | macOS | 暂不支持 |
 
 ## 📦 安装
@@ -75,7 +80,7 @@
 sudo apt install ./moofy_*_amd64.deb
 ```
 
-装好后在应用列表里找「桌宠哞哞」（Moofy），以后开机会自动出现。卸载：
+装好后在应用列表里找「桌宠哞哞」（Moofy），以后开机会自动出现（不想要的话，右键哞哞关掉“开机自动出现”）。卸载：
 
 ```bash
 sudo apt remove moofy
@@ -85,7 +90,15 @@ sudo apt remove moofy
 
 ### Windows
 
-开发中，做好后会在 [Releases](https://github.com/yl2119/snugglings/releases/latest) 里提供 Windows 安装包（.exe）。
+到 [Releases](https://github.com/yl2119/snugglings/releases/latest) 下载 `moofy_<版本>_x64-setup.exe`，双击安装，不需要管理员权限。
+
+安装包还没有代码签名，Windows SmartScreen 可能会提示，点 **更多信息 → 仍要运行** 即可。
+
+装好后在开始菜单里找「桌宠哞哞」（Moofy），以后开机会自动出现（安装时可以取消勾选，装好后也可以右键哞哞关掉“开机自动出现”）。卸载：设置 → 应用 → 安装的应用。
+
+整理桌面时不能开着桌面的“自动排列图标”，所以哞哞第一次整理时会把它关掉。
+
+池塘里的鱼保存在 `%APPDATA%\Moofy\pond.json`，卸载、升级都不会清掉。
 
 ## 📄 许可协议
 
