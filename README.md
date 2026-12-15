@@ -8,7 +8,7 @@ Runs on **Ubuntu** and **Windows**. macOS is not supported for now. Every pet sp
 
 | Pet | About | Download |
 |---|---|---|
-| <img src="moofy/docs/icon.png" width="64"><br>**[Moofy](moofy/README.md)** | A cream-white fluffy Highland cow. She lives in a little meadow in the bottom-left corner, tidies your desktop, and goes fishing with you | [Ubuntu (.deb)](https://github.com/yl2119/snugglings/releases/latest)<br>[Windows (.exe)](https://github.com/yl2119/snugglings/releases/latest) |
+| <img src="moofy/docs/icon.png" width="64"><br>**[Moofy](moofy/README.md)** | A cream-white fluffy Highland cow. She lives in a little meadow in the bottom-left corner, tidies your desktop, and goes fishing with you | [Ubuntu&nbsp;(.deb)](https://github.com/yl2119/snugglings/releases/latest)<br>[Windows&nbsp;(.exe)](https://github.com/yl2119/snugglings/releases/latest) |
 
 More pets are on the way.
 

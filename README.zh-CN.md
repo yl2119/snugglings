@@ -8,7 +8,7 @@
 
 | 桌宠 | 介绍 | 下载 |
 |---|---|---|
-| <img src="moofy/docs/icon.png" width="64"><br>**[Moofy · 哞哞](moofy/README.zh-CN.md)** | 奶油白毛绒苏格兰高地牛：住在左下角的牧场里，会帮你整理桌面，还能钓鱼、养鱼 | [Ubuntu (.deb)](https://github.com/yl2119/snugglings/releases/latest)<br>[Windows (.exe)](https://github.com/yl2119/snugglings/releases/latest) |
+| <img src="moofy/docs/icon.png" width="64"><br>**[Moofy · 哞哞](moofy/README.zh-CN.md)** | 奶油白毛绒苏格兰高地牛：住在左下角的牧场里，会帮你整理桌面，还能钓鱼、养鱼 | [Ubuntu&nbsp;(.deb)](https://github.com/yl2119/snugglings/releases/latest)<br>[Windows&nbsp;(.exe)](https://github.com/yl2119/snugglings/releases/latest) |
 
 更多桌宠，敬请期待。
 
