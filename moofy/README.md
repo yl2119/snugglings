@@ -22,6 +22,9 @@
 ## ✨ Features
 
 ### 🐮 Moofy herself
+
+<img src="docs/demo-interact.gif" alt="Petting, dragging, and sending her back to the meadow" width="100%">
+
 - Long, smooth cream fur, short fabric horns and a tartan bow. She blinks, and her eyes follow your mouse.
 - Moves smoothly. Drag her anywhere on the screen and she stays where you drop her.
 - Click her for a happy little heart. Right-click for a menu: feed her, send her to bed, let her roam, empty the pond, switch language, or close Moofy.
@@ -32,11 +35,17 @@
 - She always comes and goes along the bottom, through the barn door, never over the roof.
 
 ### 🧹 Desktop tidying
+
+<img src="docs/demo-tidy.gif" alt="A new file appears and Moofy pushes it to the top row" width="100%">
+
 - When a new file or folder shows up on your desktop, Moofy leaves the meadow and nudges the icons with her horns into neat rows along the top of the screen.
 - When you switch from two monitors to one, any file that lands inside the fence, or on a screen that no longer exists, is moved to a free spot outside the fence.
 - **She only moves icons. She never deletes files or puts them in the trash.**
 
 ### 🎣 Fishing and fish-keeping
+
+<img src="docs/demo-fishing.gif" alt="Cast, strike, and the fish flies into the pond" width="100%">
+
 - There is a lake in the bottom-right corner. Click the water to cast. The float lands and settles with two marks above the water.
 - When the float bobs, click again **within 1 second** to strike. You have a 30% chance of a catch.
 - A caught fish is flung through the air into the pond in Moofy's meadow, where it swims under the see-through water.
