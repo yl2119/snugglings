@@ -30,6 +30,8 @@
 - Click her for a happy little heart. Right-click for a menu: feed her, send her to bed, let her roam, turn "Start at sign-in" on or off, empty the pond, switch language, rename her, or close Moofy.
 - Give her any name you like (up to 10 letters). The barn and meadow signs change with it, and she remembers it next time.
 
+  <img src="docs/demo-rename.en.gif" alt="Rename from the right-click menu and the barn and meadow signs change too" width="100%">
+
 ### 🏡 The barn and the meadow
 - A red barn in the bottom-left corner, with animations for going in and out, and Zzz's while she sleeps.
 - A wooden fence encloses her meadow. Its gate stays closed and only opens when Moofy walks through, then swings shut behind her.
