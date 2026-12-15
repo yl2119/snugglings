@@ -1,0 +1,83 @@
+<p align="center">
+  <img src="docs/icon.png" width="140" alt="Moofy">
+</p>
+
+<h1 align="center">Moofy</h1>
+
+<p align="center"><b>English</b> · <a href="README.zh-CN.md">中文</a></p>
+
+<p align="center">
+  A cream-white, fluffy Highland cow that lives on your desktop 🐮<br>
+  She tidies your desktop, and goes fishing with you.
+</p>
+
+<p align="center">
+  <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-supported-E95420?logo=ubuntu&logoColor=white">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-coming%20soon-0078D6?logo=windows&logoColor=white">
+  <img alt="license" src="https://img.shields.io/badge/license-freeware-green">
+</p>
+
+![Moofy's meadow and lake](docs/screenshot.en.png)
+
+## ✨ Features
+
+### 🐮 Moofy herself
+- Long, smooth cream fur, short fabric horns and a tartan bow. She blinks, and her eyes follow your mouse.
+- Moves smoothly. Drag her anywhere on the screen and she stays where you drop her.
+- Click her for a happy little heart. Right-click for a menu: feed her, send her to bed, let her roam, empty the pond, switch language, or close Moofy.
+
+### 🏡 The barn and the meadow
+- A red barn in the bottom-left corner, with animations for going in and out, and Zzz's while she sleeps.
+- A wooden fence encloses her meadow. Its gate stays closed and only opens when Moofy walks through, then swings shut behind her.
+- She always comes and goes along the bottom, through the barn door, never over the roof.
+
+### 🧹 Desktop tidying
+- When a new file or folder shows up on your desktop, Moofy leaves the meadow and nudges the icons with her horns into neat rows along the top of the screen.
+- When you switch from two monitors to one, any file that lands inside the fence, or on a screen that no longer exists, is moved to a free spot outside the fence.
+- **She only moves icons. She never deletes files or puts them in the trash.**
+
+### 🎣 Fishing and fish-keeping
+- There is a lake in the bottom-right corner. Click the water to cast. The float lands and settles with two marks above the water.
+- When the float bobs, click again **within 1 second** to strike. You have a 30% chance of a catch.
+- A caught fish is flung through the air into the pond in Moofy's meadow, where it swims under the see-through water.
+- 7 kinds of fish, each with its own size and weight: bitterling, crucian carp, goldfish, perch, grass carp, common carp, and the rare koi. Moofy reports weights in kilograms.
+- The pond holds up to 16 fish. When it's full, the lightest one is released. Your fish are saved and survive restarts.
+
+## 🌐 Language
+
+Moofy follows your system language: Chinese if your system is in Chinese (weights in jin), English otherwise (weights in kg).
+You can also switch any time from the right-click menu, and your choice is remembered.
+
+## 💻 Supported systems
+
+| System | Status |
+|---|---|
+| Ubuntu 22.04 (GNOME desktop, X11 session) | ✅ Supported |
+| Windows 10 / 11 | 🚧 In development |
+| macOS | Not supported for now |
+
+## 📦 Install
+
+### Ubuntu 22.04 (GNOME desktop, X11 session)
+
+Download `moofy_<version>_amd64.deb` from [Releases](https://github.com/yl2119/snugglings/releases/latest), then run this in your downloads folder:
+
+```bash
+sudo apt install ./moofy_*_amd64.deb
+```
+
+Find **Moofy** in your app list. From then on she starts automatically when you log in. To uninstall:
+
+```bash
+sudo apt remove moofy
+```
+
+Your fish are saved in `~/.local/share/desktop-pet/pond.json` and survive uninstalls and upgrades.
+
+### Windows
+
+In development. A Windows installer (.exe) will be available from [Releases](https://github.com/yl2119/snugglings/releases/latest) when it's ready.
+
+## 📄 License
+
+Free to use, all rights reserved. See [LICENSE](../LICENSE).
