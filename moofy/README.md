@@ -54,6 +54,10 @@
 - When the float bobs, click again **within 1 second** to strike. You have a 30% chance of a catch.
 - A caught fish is flung through the air into the pond in Moofy's meadow, where it swims under the see-through water.
 - 7 kinds of fish, each with its own size and weight: bitterling, crucian carp, goldfish, perch, grass carp, common carp, and the rare koi. Moofy reports weights in kilograms.
+- Or right-click and ask Moofy to **go fishing for you**. She walks to the lake, casts and strikes by herself, and comes home after 3 fish (or 12 casts). To call her back early, right-click and choose "Stop fishing".
+
+  <img src="docs/demo-helper.en.gif" alt="Moofy is asked to go fishing, walks to the lake, catches one and walks home" width="100%">
+
 - There's a fish guide on a stand by the lake. Click it to see every kind of fish and how rare it is.
 
   <img src="docs/guide.en.png" alt="The fish guide" width="60%">
