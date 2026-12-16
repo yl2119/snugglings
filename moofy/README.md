@@ -43,9 +43,11 @@
 <img src="docs/demo-tidy.en.gif" alt="A new file appears and Moofy pushes it to the top row" width="100%">
 
 - When a new file or folder shows up on your desktop, Moofy leaves the meadow and nudges the icons with her horns into neat rows along the top of the screen.
+- Icons are sorted by type: shortcuts first, then folders, then files, with files of the same kind (Word, spreadsheets, slides, PDFs, pictures…) side by side.
 - When you switch from two monitors to one, any file that lands inside the fence, or on a screen that no longer exists, is moved to a free spot outside the fence.
 - **She only moves icons. She never deletes files or puts them in the trash.**
 - Icons that land inside the fence or in the lake are moved out right away. If there are too many icons for the free space, the rest stay by the lake and meadow, and she tells you.
+- Want her to leave your desktop alone? Right-click and turn **Desktop tidying** off. "Tidy the desktop" is greyed out, and she leaves every icon where it is, even new files or ones lying on the meadow or lake. Turn it back on any time.
 
 ### 🎣 Fishing and fish-keeping
 
