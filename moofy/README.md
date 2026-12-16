@@ -27,7 +27,7 @@
 
 - Long, smooth cream fur, short fabric horns and a tartan bow. She blinks, and her eyes follow your mouse.
 - Moves smoothly. Drag her anywhere on the screen and she stays where you drop her.
-- Click her for a happy little heart. Right-click for a menu: feed her, send her to bed, let her roam, turn "Start at sign-in" on or off, empty the pond, switch language, rename her, or close Moofy.
+- Click her for a happy little heart. Right-click for a menu: feed her, send her to bed, let her roam, turn "Start at sign-in" on or off, release some fish, empty the pond, switch language, rename her, or close Moofy.
 - Give her any name you like (up to 10 letters). The barn and meadow signs change with it, and she remembers it next time.
 
   <img src="docs/demo-rename.en.gif" alt="Rename from the right-click menu and the barn and meadow signs change too" width="100%">
@@ -35,7 +35,8 @@
 ### 🏡 The barn and the meadow
 - A red barn in the bottom-left corner, with animations for going in and out, and Zzz's while she sleeps.
 - A wooden fence encloses her meadow. Its gate stays closed and only opens when Moofy walks through, then swings shut behind her.
-- She always comes and goes along the bottom, through the barn door, never over the roof.
+- Two large ponds and two smaller ones, joined by narrow streams with wooden arched bridges. A spring, willows, a pine, shade trees, reeds, water lilies and a stone lantern dress the banks.
+- Moofy walks around the water and takes the bridges to cross it. She comes and goes along the bottom, through the barn door, never over the roof.
 
 ### 🧹 Desktop tidying
 
@@ -50,11 +51,11 @@
 
 <img src="docs/demo-fishing.en.gif" alt="Cast, strike, the fish flies into the pond, then open the fish guide" width="100%">
 
-- There is a lake in the bottom-right corner. Click the water to cast. The float lands and settles with two marks above the water.
+- There is a big lake with a little island in the bottom-right corner. Click the water to cast. The float lands and settles with two marks above the water.
 - When the float bobs, click again **within 1 second** to strike. You have a 30% chance of a catch.
-- A caught fish is flung through the air into the pond in Moofy's meadow, where it swims under the see-through water.
+- A caught fish is flung through the air into the ponds in Moofy's meadow, where it swims under the see-through water and follows the streams to visit the other ponds.
 - 7 kinds of fish, each with its own size and weight: bitterling, crucian carp, goldfish, perch, grass carp, common carp, and the rare koi. Moofy reports weights in kilograms.
-- Or right-click and ask Moofy to **go fishing for you**. She walks to the lake, casts and strikes by herself, and comes home after 3 fish (or 12 casts). To call her back early, right-click and choose "Stop fishing".
+- Or right-click and ask Moofy to **go fishing for you**. She walks to the lake, casts and strikes by herself, and comes home after up to 20 fish (or 80 casts), or when the ponds are full. To call her back early, right-click and choose "Stop fishing".
 
   <img src="docs/demo-helper.en.gif" alt="Moofy is asked to go fishing, walks to the lake, catches one and walks home" width="100%">
 
@@ -62,7 +63,11 @@
 
   <img src="docs/guide.en.png" alt="The fish guide" width="60%">
 
-- The pond holds up to 16 fish. When it's full, the lightest one is released. Your fish are saved and survive restarts.
+- To **set fish free**, right-click and choose "Release some fish…", then pick up to 5. Moofy scoops them out with a landing net, walks to the lake and lets them go.
+
+  <img src="docs/demo-release.en.gif" alt="Two fish are picked, scooped out with a net, carried to the lake and released" width="100%">
+
+- The ponds hold up to 60 fish. Catch another when they are full and Moofy nets the lightest fish and carries it back to the lake; a catch lighter than all of them goes straight back in. Your fish are saved and survive restarts.
 
 ## 🖥️ Screens
 
